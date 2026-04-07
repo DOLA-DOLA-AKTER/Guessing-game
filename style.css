@@ -1,0 +1,85 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    min-height: 100vh;
+}
+.container{
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px gray;
+    width: 400px;
+}
+.heading{
+    text-align: center;
+    font-weight: bold;
+    color: rgb(194, 3, 194);
+}
+.box{
+    background-color: rgb(250, 193, 250);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: lime;
+  
+}
+.box1{
+    display: none;
+    background-color: #d8edd3;
+    padding: 20px;
+    border-radius: 20px; 
+}
+.box2{
+    display: none;
+    background-color: #cfcdf1;
+    padding: 20px;
+    border-radius: 20px; 
+}
+.box3{
+    display: none;
+    background-color: rgb(241, 215, 167);
+    padding: 20px;
+    border-radius: 20px; 
+}
+.winner{
+    display: none;
+    color: purple;
+}
+input{
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 90%;
+    padding: 15px ;
+    margin-bottom: 10px;
+}
+button{
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    padding: 12px 22px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s linear;
+}
+button:hover{
+    opacity: 70%;
+}
+p{
+    color: red;
+    padding: 10px;
+}
+
+@media (max-width: 576px) {
+    .container{
+        width: 100%;
+    }
+    button{
+        font-size: 16px;
+    }
+}
